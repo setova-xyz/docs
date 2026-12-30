@@ -2,6 +2,12 @@
 
 **Setova Earn** connects your wallet directly to established on-chain lending pools and vaults with **0% Setova platform fee**.
 
+## Video Walkthrough
+
+{% embed url="https://www.youtube.com/watch?v=Dj25aolfJHI" %}
+Watch: Put idle USDC and eligible tokenized stocks to work with 0% Setova platform fee.
+{% endembed %}
+
 ## Supported Protocols & Chains
 
 | Protocol | Chains | Notes |

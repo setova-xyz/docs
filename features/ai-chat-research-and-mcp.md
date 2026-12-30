@@ -2,6 +2,12 @@
 
 Use Setova's built-in assistant or connect your favorite external AI client — **ChatGPT, Claude, Cursor, or Antigravity** — without ever handing over your signing keys.
 
+## Video Walkthrough
+
+{% embed url="https://www.youtube.com/watch?v=P_GaV283KBU" %}
+Watch: Use 13 built-in analysis skills or connect ChatGPT, Claude, and Cursor safely via MCP.
+{% endembed %}
+
 ## In-App AI Chat & Research
 
 * **Portfolio Analysis:** Ask about holdings, cross-chain balances, overlap across Sets, open orders, and AutoBuy runway.

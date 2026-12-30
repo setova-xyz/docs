@@ -2,6 +2,12 @@
 
 The **Portfolio** page gives you one live balance sheet across all chains, wallets, Earn vaults, and perpetual accounts.
 
+## Video Walkthrough
+
+{% embed url="https://www.youtube.com/watch?v=ceabFvlHjrg" %}
+Watch: Track crypto, tokenized stocks, cash, perps equity, and activity across wallets.
+{% endembed %}
+
 ## What's Included in Your Total
 
 Your headline portfolio total sums:

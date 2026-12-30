@@ -2,6 +2,12 @@
 
 Open **Portfolio → Orders** (`/portfolio/orders`) to trade spot markets immediately or schedule price-triggered buy and sell orders.
 
+## Video Walkthrough
+
+{% embed url="https://www.youtube.com/watch?v=tst_hQ1opGI" %}
+Watch: Place Spot limit buys, take-profit, stop-loss, and OCO brackets on Setova.
+{% endembed %}
+
 ## Default View & Live Pricing
 
 * The Orders screen defaults to **Spot** with a **1-day (`1D`)** chart timeframe.

@@ -2,6 +2,12 @@
 
 **AutoBuy** lets you automate recurring purchases of single tokens or multi-asset Sets on a daily, weekly, or monthly schedule without giving up custody of your wallet.
 
+## Video Walkthrough
+
+{% embed url="https://www.youtube.com/watch?v=qGbKlkX0E5o" %}
+Watch: Set up non-custodial recurring buys with built-in backtests and on-chain spend caps.
+{% endembed %}
+
 ## How It Works
 
 1. Choose your assets, target split, USD amount per buy, and cadence (`daily`, `weekly`, or `monthly`).

@@ -2,6 +2,12 @@
 
 Go from zero to your first portfolio move in a few minutes without giving up custody of your wallet.
 
+## Video Walkthrough
+
+{% embed url="https://www.youtube.com/watch?v=_zczRpuVWIE" %}
+Watch: Build a crypto and tokenized stock portfolio in 60 seconds with Setova Sets.
+{% endembed %}
+
 ## 1. Sign In or Connect a Wallet
 
 Open [app.setova.xyz](https://app.setova.xyz) and choose how you want to connect:

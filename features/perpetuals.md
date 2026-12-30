@@ -2,6 +2,12 @@
 
 Trade crypto and tokenized stock perpetual futures on **Hyperliquid** directly inside Setova while keeping margin under your own wallet address.
 
+## Video Walkthrough
+
+{% embed url="https://www.youtube.com/watch?v=tst_hQ1opGI" %}
+Watch: Trade 24/7 crypto and tokenized US stock perpetuals on Hyperliquid via Setova.
+{% endembed %}
+
 ## Markets Supported
 
 * **Main Perps:** Liquid crypto perpetual contracts on Hyperliquid L1.

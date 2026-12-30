@@ -2,6 +2,12 @@
 
 A **Set** is a weighted basket of crypto or tokenized stocks — for example, `50% BTC / 30% ETH / 20% SOL` — that you buy or sell together while keeping every token directly in your own wallet.
 
+## Video Walkthrough
+
+{% embed url="https://www.youtube.com/watch?v=_zczRpuVWIE" %}
+Watch: Buy weighted crypto and stock baskets in one tap with Setova Sets.
+{% endembed %}
+
 ## Featured & Community Sets
 
 Browse curated baskets on **Sets**:

@@ -2,6 +2,12 @@
 
 The **Markets** hub puts live crypto prices and tokenized US equities on one screen.
 
+## Video Walkthrough
+
+{% embed url="https://www.youtube.com/watch?v=uJhu0wT00lk" %}
+Watch: Track crypto, equity sectors, S&P 500 heatmap, and tokenized US stocks on one screen.
+{% endembed %}
+
 ## Market Overview
 
 * **Crypto Markets:** Live prices, rankings, volume, and 24h momentum powered by CoinGecko and on-chain DEX liquidity.

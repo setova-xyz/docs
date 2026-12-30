@@ -2,6 +2,12 @@
 
 **Radar** watches your tracked tokens and market thresholds around the clock and delivers actionable alerts via **Telegram (`@setova_bot`)** and in-app notifications.
 
+## Video Walkthrough
+
+{% embed url="https://www.youtube.com/watch?v=jvCWsLWnctQ" %}
+Watch: Create plain-English price alerts delivered to Telegram with Setova Radar.
+{% endembed %}
+
 ## Creating a Radar
 
 Open **Radar** (`/radar`) and choose what to monitor:
