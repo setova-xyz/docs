@@ -1,6 +1,6 @@
 # Season Zero & Rewards
 
-**Season Zero** runs for **90 days (January 1 – March 31, 2027 UTC)** and rewards active Setova users with weekly prizes and a shot at the **Top 1,000 Fee-Share Pass**.
+**Season Zero** runs for **90 days (January 4 – April 4, 2027 (15:00 UTC))** and rewards active Setova users with weekly prizes and a shot at the **Top 1,000 Fee-Share Pass**.
 
 ## Qualifying for the Top 1,000 Grand Prize
 
