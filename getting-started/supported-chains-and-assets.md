@@ -8,7 +8,7 @@ Setova unifies crypto, stablecoins, tokenized equities, lending markets, and per
 | --- | --- | --- | --- |
 | **Base** | Core crypto, Coinbase B20 stock tokens, Aave V3/V4, Morpho, Creator USDC payouts, Radar x402, Launchpad V4 | USDC | Cash Gas (USDC) or ETH |
 | **Solana** | 24/7 crypto, Backed xStocks, Jupiter swaps, Jupiter Lend | USDC | Cash Gas (USDC) or SOL |
-| **Arbitrum** | Aave V3, Morpho Vaults, Hyperliquid bridge staging | USDC | Cash Gas (USDC) or ETH |
+| **Arbitrum** | Default cash option (USDC), spot & wide-token trading (ARB, GMX, PENDLE, LINK, WBTC, WETH, etc.), Aave V3, Morpho Vaults, Hyperliquid bridge staging, Launchpad V4 | USDC | Cash Gas (USDC) or ETH |
 | **BNB Chain** | Global crypto markets, XAUT (gold), Aave V3, Launchpad V4 | USDT / USDC | Cash Gas (USDT) or BNB |
 | **Robinhood Chain** | Tokenized US stock L2, Launchpad V4 | USDG | Cash Gas or ETH |
 | **Hyperliquid** | Main perpetuals & tokenized stock (`xyz`) perpetuals | USDC (margin) | Zero gas on order placement |

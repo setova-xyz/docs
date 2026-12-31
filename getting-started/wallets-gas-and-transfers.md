@@ -9,6 +9,14 @@ Setova uses modern account abstraction so you get one-tap multichain UX without 
 * **Solana Wallet:** Your Solana address holds SPL tokens, xStocks, and Jupiter Lend positions directly.
 * **Hyperliquid Account:** Margin sits on Hyperliquid L1 under your own address, with separate balances for Main Perps and Stock (`xyz`) Perps.
 
+## Default Cash Network (Base or Arbitrum USDC)
+
+You can choose **Base USDC** or **Arbitrum USDC** as your Default Cash network on first visit, inside **Add Cash**, or under **Settings → Wallets**.
+
+* Sending USDC on your chosen Default Cash chain goes directly to your Setova Wallet with zero bridge fee.
+* Deposits from other chains bridge automatically into your Default Cash USDC.
+* Spot buys, Sets, and cross-chain routes fund from your Default Cash USDC (with a one-tap switch in the Buy modal if your other home chain holds enough balance).
+
 ## Cash Gas (No Native Token Juggling)
 
 On EVM chains, Pimlico's bundler and paymaster let you pay network gas directly in **USDC** (or **USDT** on BNB Chain) when you don't hold ETH or BNB.
